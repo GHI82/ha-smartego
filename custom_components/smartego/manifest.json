@@ -1,0 +1,7 @@
+{
+  "domain": "smartego",
+  "name": "SmartEgo Heater",
+  "version": "1.0.0",
+  "iot_class": "local_polling",
+  "requirements": ["pymodbus>=3.0.0"]
+}
