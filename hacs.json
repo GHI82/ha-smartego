@@ -1,0 +1,5 @@
+{
+  "name": "SmartEgo Heater",
+  "domains": ["smartego"],
+  "content_in_root": false
+}
